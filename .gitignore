@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env/
+
+# Large Data Files (GitHub blocks files > 100MB)
+data/glove*
+data/full_dataset.csv
+
+# Saved Models (Can be large)
+models/*.h5
+models/*.keras
+
+# OS generated files
+.DS_Store
+Thumbs.db
